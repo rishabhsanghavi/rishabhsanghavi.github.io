@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rishabh Sanghavi</title>
+<meta name="description" content="Rishabh Sanghavi, Ph.D. — computational chemical engineer working on inverse design, optimization and molecular simulation for materials.">
+<meta property="og:title" content="Rishabh Sanghavi">
+<meta property="og:description" content="Inverse design, optimization and molecular simulation for materials. On the job market for postdoc and research scientist positions.">
+<style>
+  :root {
+    --ink: #1d1d22;
+    --muted: #5d5d68;
+    --line: #e4e2ea;
+    --accent: #4b2e83;      /* UW purple */
+    --accent-soft: #f3effa;
+    --max: 760px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    color: var(--ink);
+    background: #fff;
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h1, h2, h3 { font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; font-weight: 600; line-height: 1.25; }
+  h1 { font-size: 2.3rem; margin: 0; }
+  h2 { font-size: 1.5rem; margin: 3rem 0 1rem; padding-top: .5rem; border-top: 1px solid var(--line); }
+  h3 { font-size: 1.15rem; margin: 2rem 0 .5rem; }
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 1.25rem; }
+
+  /* nav */
+  nav { position: sticky; top: 0; background: rgba(255,255,255,.94); backdrop-filter: blur(6px); border-bottom: 1px solid var(--line); z-index: 10; }
+  nav .wrap { display: flex; justify-content: space-between; align-items: center; height: 3.2rem; }
+  nav .name { font-weight: 600; color: var(--ink); }
+  nav ul { list-style: none; display: flex; gap: 1.25rem; margin: 0; padding: 0; font-size: .95rem; }
+  nav ul a { color: var(--muted); }
+  nav ul a:hover { color: var(--accent); text-decoration: none; }
+
+  /* intro */
+  .intro { display: flex; gap: 2rem; align-items: center; margin: 3rem 0 1.5rem; }
+  .photo { flex: 0 0 150px; width: 150px; height: 150px; border-radius: 50%; object-fit: cover;
+           background: var(--accent-soft); color: var(--accent); display: grid; place-items: center;
+           font: 600 2.6rem "Iowan Old Style", Georgia, serif; }
+  .role { color: var(--muted); margin: .3rem 0 .8rem; }
+  .links { display: flex; flex-wrap: wrap; gap: .4rem 1.1rem; font-size: .97rem; }
+  .links a::after { content: " ↗"; font-size: .8em; }
+  .links a.internal::after { content: ""; }
+
+  .market { background: var(--accent-soft); border-radius: 10px; padding: .9rem 1.1rem; margin: 1.5rem 0; }
+  .market strong { color: var(--accent); }
+
+  /* research */
+  figure { margin: 1.2rem 0; }
+  figure img { width: 100%; display: block; border-radius: 6px; }
+  figcaption { font-size: .88rem; color: var(--muted); margin-top: .4rem; }
+  .trio { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin: 1.2rem 0; }
+  .trio figure { margin: 0; }
+  .trio img { aspect-ratio: 1 / 1; object-fit: contain; background: #fff; border: 1px solid var(--line); }
+
+  /* lists */
+  ol.pubs { padding-left: 1.4rem; }
+  ol.pubs li { margin-bottom: .8rem; }
+  .venue { color: var(--muted); }
+  .me { font-weight: 600; }
+  .tag { display: inline-block; font-size: .75rem; padding: .05rem .45rem; border-radius: 4px; background: var(--accent-soft); color: var(--accent); margin-left: .3rem; vertical-align: 1px; }
+  .rows { list-style: none; padding: 0; margin: 0; }
+  .rows li { display: grid; grid-template-columns: 9.5rem 1fr; gap: 1rem; padding: .45rem 0; border-bottom: 1px solid var(--line); }
+  .rows li:last-child { border-bottom: 0; }
+  .when { color: var(--muted); font-size: .92rem; }
+  .sub { color: var(--muted); font-size: .94rem; }
+
+  footer { margin: 4rem 0 2.5rem; padding-top: 1.2rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .92rem; }
+
+  @media (max-width: 640px) {
+    body { font-size: 16px; }
+    nav ul { gap: .8rem; }
+    nav .name { display: none; }
+    .intro { flex-direction: column; text-align: center; margin-top: 2rem; }
+    .links { justify-content: center; }
+    .trio { grid-template-columns: 1fr; }
+    .rows li { grid-template-columns: 1fr; gap: 0; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="name" href="#top">Rishabh Sanghavi</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="resume.pdf">CV</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="wrap" id="top">
+
+  <section class="intro" id="about">
+    <!-- To use a photo: add assets/headshot.jpg and replace this div with
+         <img class="photo" src="assets/headshot.jpg" alt="Rishabh Sanghavi"> -->
+    <div class="photo" aria-hidden="true">RS</div>
+    <div>
+      <h1>Rishabh Sanghavi</h1>
+      <p class="role">Ph.D., Chemical Engineering · University of Washington, Seattle</p>
+      <div class="links">
+        <a class="internal" href="resume.pdf">CV (PDF)</a>
+        <a href="https://scholar.google.com/citations?user=UaBPHCgAAAAJ&amp;hl=en">Google Scholar</a>
+        <a href="https://www.linkedin.com/in/rishabhdsanghavi/">LinkedIn</a>
+        <a href="https://github.com/rishabhsanghavi">GitHub</a>
+        <a class="internal" href="mailto:rishabhsanghavi21@gmail.com">Email</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="market">
+    <strong>On the job market.</strong> I'm looking for postdoc or research scientist positions, starting as soon as possible.
+  </div>
+
+  <p>
+    I'm a computational chemical engineer who builds optimization and simulation tools for designing materials.
+    My Ph.D. work with <a href="https://www.cheme.washington.edu/facultyfinder/zachary-sherman">Prof. Zachary Sherman</a> at the University of Washington
+    developed an inverse-design framework for self-assembled nanoparticle metamaterials: you specify the optical response you want,
+    and gradient-based optimization finds the nanoparticle sizes, chemistries and positions that produce it.
+  </p>
+  <p>
+    Before that, I used density functional theory and molecular dynamics to study plastic upcycling with
+    Prof. Jim Pfaendtner, built deep-learning models for NMR structure identification at Corteva Agriscience, and
+    modeled bio-based chemical processes at ADM. I also have hands-on experimental experience in thin-film solution coating,
+    pharmaceutical formulation and metal–organic framework synthesis.
+  </p>
+
+  <h2 id="research">Research</h2>
+
+  <h3>Inverse design of plasmonic nanoparticle metamaterials</h3>
+  <p>
+    Self-assembled plasmonic nanoparticles are a scalable route to optical metamaterials, but the design space
+    (the size, chemistry and position of every particle) is enormous. I developed a framework that couples a fast coupled-dipole
+    solver, the mutual polarization method, with analytic gradients and adjoint optimization. The gradient of the extinction cross-section with respect to particle positions
+    turns out to be proportional to the electrostatic force on each particle, so gradients for thousands of particles cost a single
+    matrix–vector multiply.
+  </p>
+  <figure>
+    <img src="assets/framework.jpg" alt="Inverse design loop: a target optical property drives updates to nanoparticle parameters via electromagnetic simulation and gradients.">
+    <figcaption>The inverse design loop: specify a target optical property, simulate, compute gradients, update the nanoparticles.</figcaption>
+  </figure>
+  <div class="trio">
+    <figure>
+      <img src="assets/metasurface.jpg" alt="Stratified metasurface of nanoparticle layers coloured by plasma frequency.">
+      <figcaption><strong>Physicochemical design.</strong> Tuning the size and doping of each layer turns a metasurface into a band-stop filter.</figcaption>
+    </figure>
+    <figure>
+      <img src="assets/structure.jpg" alt="Optimized 3D arrangement of identical nanoparticles forming chain-like structures.">
+      <figcaption><strong>Structure design.</strong> Arranging identical particles alone produces complex, tunable spectra.</figcaption>
+    </figure>
+    <figure>
+      <img src="assets/nearfield.jpg" alt="Near-field intensity map with hot spots inside target circles.">
+      <figcaption><strong>Near-field design.</strong> Particles are placed so that field hot spots fall inside target regions.</figcaption>
+    </figure>
+  </div>
+  <p class="sub">
+    Ongoing work extends this framework to metamaterials whose response doesn't depend on incident angle, to reflectance and transmittance targets, and to
+    Bayesian optimization.
+  </p>
+
+  <h3>Molecular simulation for plastic upcycling</h3>
+  <p>
+    With Prof. Jim Pfaendtner, I used DFT to map reaction pathways for the methanolysis of PET with tertiary amine catalysts, and
+    molecular dynamics to study how polyethylene and polypropylene behave in different solvents.
+  </p>
+
+  <h3>Earlier experimental work</h3>
+  <p>
+    As an undergraduate with Prof. Ying Diao (UIUC), I solution-printed pharmaceutical thin films and studied how
+    nanoconfinement changes molecular packing and dissolution. At the National University of Singapore, I synthesized aluminum MOFs
+    for natural gas storage.
+  </p>
+
+  <h2 id="publications">Publications</h2>
+  <ol class="pubs">
+    <li>
+      <span class="me">R. Sanghavi</span>, Z. M. Sherman.
+      <a href="https://doi.org/10.26434/chemrxiv.15010500/v1">Inverse Design of Optical Metamaterials Assembled from Plasmonic Nanoparticles.</a>
+      <span class="venue"><em>ChemRxiv</em>, 2026.</span><span class="tag">preprint</span>
+    </li>
+    <li>
+      <span class="me">R. Sanghavi</span>, N. Intan, S. Xie, H. Lin, J. Pfaendtner.
+      <a href="https://doi.org/10.1021/acs.jpca.4c02276">Reaction Pathway Analysis of PET Deconstruction via Methanolysis and Tertiary Amine Catalysts.</a>
+      <span class="venue"><em>J. Phys. Chem. A</em> 128 (29), 5883–5891, 2024.</span>
+    </li>
+    <li>
+      P. Kafle, <span class="me">R. Sanghavi</span>, S. Punjani, D. Davies, Y. Diao.
+      <a href="https://pubs.acs.org/doi/abs/10.1021/acsami.1c08398">Drastic Modulation of Molecular Packing and Intrinsic Dissolution Rates by Meniscus-Guided Coating of Extremely Confined Pharmaceutical Thin Films.</a>
+      <span class="venue"><em>ACS Appl. Mater. Interfaces</em> 13 (47), 56519–56529, 2021.</span>
+    </li>
+    <li>
+      <span class="me">R. Sanghavi</span>, K. C. Lam, V. Kotova, S. Boczek, Z. M. Sherman.
+      Designing Incident-Angle Independent Metamaterials using Adjoint Optimization.
+      <span class="venue">In preparation.</span>
+    </li>
+    <li>
+      A. Nixon, <span class="me">R. Sanghavi</span>, A. Ersoy, Z. M. Sherman.
+      Magnetic Control of Plasmonic Coupling in Paramagnetic Colloidal Nanoparticles.
+      <span class="venue">In preparation.</span>
+    </li>
+  </ol>
+
+  <h3>Selected presentations</h3>
+  <ul class="rows">
+    <li><span class="when">Apr 2025</span><span>Inverse Design of Extinction Spectra of Plasmonic Nanoparticles — <span class="sub">MRS Spring Meeting, Seattle</span></span></li>
+    <li><span class="when">Jun 2024</span><span>Inverse Design of Extinction Spectra of Plasmonic Nanoparticles — <span class="sub">ACS Colloid &amp; Surface Science Symposium, Seattle</span></span></li>
+    <li><span class="when">Jul 2022</span><span>DFT Investigation of Key Reaction Steps in Polymer Upcycling by Catalytic Solvolysis (poster) — <span class="sub">FOMMS, Delavan, WI</span></span></li>
+  </ul>
+
+  <h2 id="experience">Experience</h2>
+  <ul class="rows">
+    <li><span class="when">2023 – 2026</span><span><strong>Graduate Researcher</strong>, Sherman Lab, University of Washington<br><span class="sub">Inverse design, optical simulation, adjoint &amp; Bayesian optimization</span></span></li>
+    <li><span class="when">2022 – 2023</span><span><strong>Graduate Researcher</strong>, Pfaendtner Lab, University of Washington<br><span class="sub">DFT and MD for polymer upcycling</span></span></li>
+    <li><span class="when">2021</span><span><strong>Deep Learning Chemistry Research Intern</strong>, Corteva Agriscience<br><span class="sub">Siamese networks for HSQC 2D-NMR structure identification</span></span></li>
+    <li><span class="when">2020 – 2021</span><span><strong>Process Modeling Engineering Intern</strong>, ADM<br><span class="sub">Aspen Plus process models, CAPEX/OPEX estimation, fermentation kinetics</span></span></li>
+    <li><span class="when">2017 – 2021</span><span><strong>Undergraduate Researcher</strong>, Diao Lab, UIUC<br><span class="sub">Solution-printed pharmaceutical thin films</span></span></li>
+  </ul>
+
+  <h3>Education</h3>
+  <ul class="rows">
+    <li><span class="when">2021 – 2026</span><span><strong>Ph.D. &amp; M.S., Chemical Engineering</strong>, University of Washington</span></li>
+    <li><span class="when">2016 – 2020</span><span><strong>B.S., Chemical &amp; Biomolecular Engineering</strong> (distinction), University of Illinois Urbana-Champaign</span></li>
+  </ul>
+
+  <h3>Honors &amp; service</h3>
+  <ul class="rows">
+    <li><span class="when">2024 – 2025</span><span>Clean Energy Institute Graduate Fellow &amp; Clean Energy Outreach Fellow</span></li>
+    <li><span class="when">2022 – 2023</span><span>Teaching Assistant, Chemical Engineering Laboratory II (Unit Operations)</span></li>
+    <li><span class="when">Ongoing</span><span>Mentored three undergraduates and an REU student; outreach at UW Engineering Discovery Days and Introduce-a-Girl to Science</span></li>
+  </ul>
+
+  <footer>
+    <a href="mailto:rishabhsanghavi21@gmail.com">rishabhsanghavi21@gmail.com</a> ·
+    <a href="https://www.linkedin.com/in/rishabhdsanghavi/">LinkedIn</a> ·
+    <a href="https://scholar.google.com/citations?user=UaBPHCgAAAAJ&amp;hl=en">Google Scholar</a> ·
+    <a href="https://github.com/rishabhsanghavi">GitHub</a>
+    <br>© 2026 Rishabh Sanghavi
+  </footer>
+</main>
+</body>
+</html>
