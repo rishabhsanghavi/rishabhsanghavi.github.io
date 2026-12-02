@@ -60,6 +60,11 @@
   .trio { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin: 1.2rem 0; }
   .trio figure { margin: 0; }
   .trio img { aspect-ratio: 1 / 1; object-fit: contain; background: #fff; border: 1px solid var(--line); }
+  .duo { display: grid; gap: 1.4rem; margin: 1.2rem 0; }
+  .duo figure { margin: 0; }
+  .duo figure:first-child img { max-width: 520px; margin: 0 auto; }
+  .duo figure:last-child img { max-width: 620px; margin: 0 auto; }
+  .duo img { border: 1px solid var(--line); background: #fff; }
 
   /* lists */
   ol.pubs { padding-left: 1.4rem; }
@@ -104,9 +109,7 @@
 <main class="wrap" id="top">
 
   <section class="intro" id="about">
-    <!-- To use a photo: add assets/headshot.jpg and replace this div with
-         <img class="photo" src="assets/headshot.jpg" alt="Rishabh Sanghavi"> -->
-    <div class="photo" aria-hidden="true">RS</div>
+    <img class="photo" src="assets/headshot.jpg" alt="Rishabh Sanghavi">
     <div>
       <h1>Rishabh Sanghavi</h1>
       <p class="role">Ph.D., Chemical Engineering · University of Washington, Seattle</p>
@@ -175,6 +178,17 @@
     With Prof. Jim Pfaendtner, I used DFT to map reaction pathways for the methanolysis of PET with tertiary amine catalysts, and
     molecular dynamics to study how polyethylene and polypropylene behave in different solvents.
   </p>
+  <div class="duo">
+    <figure>
+      <img src="assets/pet_overview.png" alt="PET reacts with methanol, with a tertiary amine catalyst, to give dimethyl terephthalate (DMT) and ethylene glycol (EG).">
+      <figcaption><strong>PET methanolysis.</strong> Tertiary amines catalyze breakdown of PET into its monomers, DMT and EG.</figcaption>
+    </figure>
+    <figure>
+      <img src="assets/pet_energy.png" alt="DFT energy profiles for ethyl benzoate methanolysis with six tertiary amine catalysts and without a catalyst.">
+      <figcaption><strong>Catalyst screening with DFT.</strong> Every tertiary amine lowers the transesterification barrier relative to no catalyst.</figcaption>
+    </figure>
+  </div>
+  <p class="sub">Figures adapted from Sanghavi <em>et al.</em>, <a href="https://doi.org/10.1021/acs.jpca.4c02276"><em>J. Phys. Chem. A</em> 2024</a>.</p>
 
   <h3>Earlier experimental work</h3>
   <p>
