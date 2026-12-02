@@ -60,11 +60,11 @@
   .trio { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin: 1.2rem 0; }
   .trio figure { margin: 0; }
   .trio img { aspect-ratio: 1 / 1; object-fit: contain; background: #fff; border: 1px solid var(--line); }
-  .duo { display: grid; gap: 1.4rem; margin: 1.2rem 0; }
-  .duo figure { margin: 0; }
-  .duo figure:first-child img { max-width: 520px; margin: 0 auto; }
-  .duo figure:last-child img { max-width: 620px; margin: 0 auto; }
-  .duo img { border: 1px solid var(--line); background: #fff; }
+  .pair { display: flex; gap: 2rem; align-items: stretch;
+          width: min(1000px, calc(100vw - 2.5rem)); margin: 1.4rem 0 .4rem 50%; transform: translateX(-50%); }
+  .pair figure { margin: 0; min-width: 0; display: flex; flex-direction: column; }
+  .pair figure > a { flex: 1; display: flex; align-items: center; justify-content: center; }
+  .pair figure.zoomed img { width: 92%; }
 
   /* lists */
   ol.pubs { padding-left: 1.4rem; }
@@ -87,6 +87,8 @@
     .intro { flex-direction: column; text-align: center; margin-top: 2rem; }
     .links { justify-content: center; }
     .trio { grid-template-columns: 1fr; }
+    .pair { flex-direction: column; gap: 1.2rem; }
+    .pair figure { flex: none !important; }
     .rows li { grid-template-columns: 1fr; gap: 0; }
   }
 </style>
@@ -178,17 +180,17 @@
     With Prof. Jim Pfaendtner, I used DFT to map reaction pathways for the methanolysis of PET with tertiary amine catalysts, and
     molecular dynamics to study how polyethylene and polypropylene behave in different solvents.
   </p>
-  <div class="duo">
-    <figure>
-      <img src="assets/pet_overview.png" alt="PET reacts with methanol, with a tertiary amine catalyst, to give dimethyl terephthalate (DMT) and ethylene glycol (EG).">
+  <div class="pair">
+    <figure style="flex: 1">
+      <a href="assets/pet_toc.png"><img src="assets/pet_toc.png" alt="PET reacts with methanol and a tertiary amine catalyst to give dimethyl terephthalate (DMT) and ethylene glycol (EG)."></a>
       <figcaption><strong>PET methanolysis.</strong> Tertiary amines catalyze breakdown of PET into its monomers, DMT and EG.</figcaption>
     </figure>
-    <figure>
-      <img src="assets/pet_energy.png" alt="DFT energy profiles for ethyl benzoate methanolysis with six tertiary amine catalysts and without a catalyst.">
-      <figcaption><strong>Catalyst screening with DFT.</strong> Every tertiary amine lowers the transesterification barrier relative to no catalyst.</figcaption>
+    <figure class="zoomed" style="flex: 1">
+      <a href="assets/pet_fig1.png"><img src="assets/pet_fig1.png" alt="Ball-and-stick model of a model ester and methanol, and the configuration defined by the C–O (R1) and O–H (R2) distances."></a>
+      <figcaption><strong>Reaction coordinates.</strong> DFT tracks bond distances R1 and R2 as methanol attacks a model ester.</figcaption>
     </figure>
   </div>
-  <p class="sub">Figures adapted from Sanghavi <em>et al.</em>, <a href="https://doi.org/10.1021/acs.jpca.4c02276"><em>J. Phys. Chem. A</em> 2024</a>.</p>
+  <p class="sub">Click a figure to enlarge. Adapted from Sanghavi <em>et al.</em>, <a href="https://doi.org/10.1021/acs.jpca.4c02276"><em>J. Phys. Chem. A</em> 2024</a>.</p>
 
   <h3>Earlier experimental work</h3>
   <p>
