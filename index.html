@@ -60,11 +60,11 @@
   .trio { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin: 1.2rem 0; }
   .trio figure { margin: 0; }
   .trio img { aspect-ratio: 1 / 1; object-fit: contain; background: #fff; border: 1px solid var(--line); }
-  .pair { display: flex; gap: 2rem; align-items: stretch;
-          width: min(1000px, calc(100vw - 2.5rem)); margin: 1.4rem 0 .4rem 50%; transform: translateX(-50%); }
-  .pair figure { margin: 0; min-width: 0; display: flex; flex-direction: column; }
-  .pair figure > a { flex: 1; display: flex; align-items: center; justify-content: center; }
-  .pair figure.zoomed img { width: 92%; }
+  .pair { margin: 1.2rem 0 .4rem; }
+  .pair figure { margin: 0 0 1.4rem; }
+  .pair img { margin: 0 auto; }
+  .pair figure.toc img { max-width: 470px; }
+  .pair figure.zoomed img { max-width: 580px; }
 
   /* lists */
   ol.pubs { padding-left: 1.4rem; }
@@ -87,8 +87,6 @@
     .intro { flex-direction: column; text-align: center; margin-top: 2rem; }
     .links { justify-content: center; }
     .trio { grid-template-columns: 1fr; }
-    .pair { flex-direction: column; gap: 1.2rem; }
-    .pair figure { flex: none !important; }
     .rows li { grid-template-columns: 1fr; gap: 0; }
   }
 </style>
@@ -132,8 +130,8 @@
   <p>
     I'm a computational chemical engineer who builds optimization and simulation tools for designing materials.
     My Ph.D. work with <a href="https://www.cheme.washington.edu/facultyfinder/zachary-sherman">Prof. Zachary Sherman</a> at the University of Washington
-    developed an inverse-design framework for self-assembled nanoparticle metamaterials. For a desired optical response,
-    gradient-based optimization finds the nanoparticle sizes, chemistries and positions that produce it.
+    developed an inverse-design framework for self-assembled nanoparticle metamaterials: you specify the optical response you want,
+    and gradient-based optimization finds the nanoparticle sizes, chemistries and positions that produce it.
   </p>
   <p>
     Before that, I used density functional theory and molecular dynamics to study plastic upcycling with
@@ -181,16 +179,16 @@
     molecular dynamics to study how polyethylene and polypropylene behave in different solvents.
   </p>
   <div class="pair">
-    <figure style="flex: 1">
+    <figure class="toc">
       <a href="assets/pet_toc.png"><img src="assets/pet_toc.png" alt="PET reacts with methanol and a tertiary amine catalyst to give dimethyl terephthalate (DMT) and ethylene glycol (EG)."></a>
       <figcaption><strong>PET methanolysis.</strong> Tertiary amines catalyze breakdown of PET into its monomers, DMT and EG.</figcaption>
     </figure>
-    <figure class="zoomed" style="flex: 1">
+    <figure class="zoomed">
       <a href="assets/pet_fig1.png"><img src="assets/pet_fig1.png" alt="Ball-and-stick model of a model ester and methanol, and the configuration defined by the C–O (R1) and O–H (R2) distances."></a>
       <figcaption><strong>Reaction coordinates.</strong> DFT tracks bond distances R1 and R2 as methanol attacks a model ester.</figcaption>
     </figure>
   </div>
-  <p class="sub">Click a figure to enlarge. Adapted from Sanghavi <em>et al.</em>, <a href="https://doi.org/10.1021/acs.jpca.4c02276"><em>J. Phys. Chem. A</em> 2024</a>.</p>
+  <p class="sub">Figures adapted from Sanghavi <em>et al.</em>, <a href="https://doi.org/10.1021/acs.jpca.4c02276"><em>J. Phys. Chem. A</em> 2024</a>.</p>
 
   <h3>Earlier experimental work</h3>
   <p>
