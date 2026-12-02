@@ -130,8 +130,8 @@
   <p>
     I'm a computational chemical engineer who builds optimization and simulation tools for designing materials.
     My Ph.D. work with <a href="https://www.cheme.washington.edu/facultyfinder/zachary-sherman">Prof. Zachary Sherman</a> at the University of Washington
-    developed an inverse-design framework for self-assembled nanoparticle metamaterials: you specify the optical response you want,
-    and gradient-based optimization finds the nanoparticle sizes, chemistries and positions that produce it.
+    developed an inverse-design framework for self-assembled nanoparticle metamaterials. For a desired optical response,
+    a gradient-based optimization finds the nanoparticle sizes, chemistries and positions that produce it.
   </p>
   <p>
     Before that, I used density functional theory and molecular dynamics to study plastic upcycling with
@@ -148,7 +148,7 @@
     (the size, chemistry and position of every particle) is enormous. I developed a framework that couples a fast coupled-dipole
     solver, the mutual polarization method, with analytic gradients and adjoint optimization. The gradient of the extinction cross-section with respect to particle positions
     turns out to be proportional to the electrostatic force on each particle, so gradients for thousands of particles cost a single
-    matrix–vector multiply.
+    matrix–vector solve.
   </p>
   <figure>
     <img src="assets/framework.jpg" alt="Inverse design loop: a target optical property drives updates to nanoparticle parameters via electromagnetic simulation and gradients.">
